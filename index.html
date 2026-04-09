@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Pagoli 🌸</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ══════════════════════════════════════
+         Password Modal
+    ══════════════════════════════════════ -->
+    <div id="passwordModal">
+        <div class="lock-wrap">🔒</div>
+        <div class="modal-card">
+            <h2>Just for you, my love 🌸</h2>
+            <p class="hint">Whisper our little secret to unlock ✨</p>
+            <input
+                type="password"
+                class="pw-input"
+                id="pwInput"
+                placeholder="our little secret…"
+                autocomplete="off"
+            >
+            <br>
+            <button class="open-btn" id="openBtn">Open with Love 💕</button>
+        </div>
+    </div>
+
+    <!-- ══════════════════════════════════════
+         Welcome Screen
+    ══════════════════════════════════════ -->
+    <div id="welcomeScreen">
+        <div class="welcome-heart">💖</div>
+        <h1 class="welcome-text">Welcome, my love 🌷</h1>
+        <p class="welcome-sub">I made this just for you…</p>
+    </div>
+
+    <!-- ══════════════════════════════════════
+         Main Content
+    ══════════════════════════════════════ -->
+    <div class="container" id="mainContent">
+
+        <h1 class="page-title">For my pagoli 💌</h1>
+
+        <!-- Tab Buttons -->
+        <div class="tabs">
+            <button class="tab active" data-tab="love-letter">💌 Love Letter</button>
+            <button class="tab"        data-tab="music">🎵 Our Songs</button>
+            <button class="tab"        data-tab="notes">🌸 Reminders</button>
+            <button class="tab"        data-tab="gallery">🌷 Flowers</button>
+        </div>
+
+        <!-- Tab Panels -->
+        <div class="content-area">
+
+            <!-- ── Love Letter ── -->
+            <div class="tab-content active" id="love-letter">
+                <h2 class="section-title">My pufferfish 🐡</h2>
+
+                <div class="letter" id="loveLetter">
+                    <div class="letter-header">
+                        <h3>A Letter For My Cupcake 💕</h3>
+                        <span class="tap-hint" id="tapHint">👇 tap to open</span>
+                    </div>
+                    <div class="letter-divider"></div>
+                    <div class="letter-body">
+                        <p>Meri jaan,</p>
+                        <p>Every day with you feels like a beautiful dream I never want to wake up from. Your smile brightens even my darkest days, and your laughter… it's still my favourite melody in the whole world.</p>
+                        <p>I truly cherish every moment we spend together — from our silly little inside jokes to those deep, late-night conversations that somehow make everything feel lighter. Even the quiet moments with you feel so special, like they mean something more.</p>
+                        <p>You've shown me what real happiness feels like, the kind I didn't even know I was missing before you. And I'm honestly so grateful to have you in my life.</p>
+                        <p>No matter where life takes us, just remember this — my heart is yours, and it always will be. 🌸</p>
+                        <div class="signature">Forever yours, monkey 💖</div>
+                        <div class="seal">🌹</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ── Our Songs ── -->
+            <div class="tab-content" id="music">
+                <h2 class="section-title">Songs that remind me of you 🎶</h2>
+                <p class="music-intro">Every time these play, I think of you — every single time.</p>
+
+                <div class="song-card">
+                    <div class="song-header">
+                        <div class="note-badge">🎵</div>
+                        <div class="song-meta">
+                            <h4>Ishq Hai</h4>
+                            <p>Anurag Saikia</p>
+                            <span class="why-tag">feels like you 🌸</span>
+                        </div>
+                    </div>
+                    <div class="spotify-wrap">
+                        <iframe
+                            src="https://open.spotify.com/embed/track/3vCzLB6kS2lGcIpm1OOUsy?utm_source=generator&theme=0"
+                            height="80"
+                            frameborder="0"
+                            allowfullscreen
+                            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+
+                <div class="song-card">
+                    <div class="song-header">
+                        <div class="note-badge">🎵</div>
+                        <div class="song-meta">
+                            <h4>Enna Sona</h4>
+                            <p>A.R. Rahman</p>
+                            <span class="why-tag">our kind of love 💕</span>
+                        </div>
+                    </div>
+                    <div class="spotify-wrap">
+                        <iframe
+                            src="https://open.spotify.com/embed/track/6bdpj89aYEBjhpsenXAsmO?utm_source=generator&theme=0"
+                            height="80"
+                            frameborder="0"
+                            allowfullscreen
+                            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ── Reminders ── -->
+            <div class="tab-content" id="notes">
+                <h2 class="section-title">Some reminders, just for you 🌸</h2>
+                <div class="notes-grid">
+                    <div class="note-card">
+                        <span class="note-icon">💛</span>
+                        <p>Take care of yourself always — you matter more than you know.</p>
+                    </div>
+                    <div class="note-card">
+                        <span class="note-icon">🍜</span>
+                        <p>Eat and drink on time, okay? Don't skip your meals!</p>
+                    </div>
+                    <div class="note-card">
+                        <span class="note-icon">💗</span>
+                        <p>You're mine… always and forever. Don't ever forget that.</p>
+                    </div>
+                    <div class="note-card">
+                        <span class="note-icon">🌷</span>
+                        <p>You are the most beautiful thing in my entire world.</p>
+                    </div>
+                    <div class="note-card">
+                        <span class="note-icon">🌙</span>
+                        <p>Sleep well — even when I'm not there, I'm watching over you.</p>
+                    </div>
+                    <div class="note-card">
+                        <span class="note-icon">✨</span>
+                        <p>You deserve all the good things. Every single one of them.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ── Flowers Gallery ── -->
+            <div class="tab-content" id="gallery">
+                <h2 class="section-title">Flowers, because you deserve them 🌺</h2>
+                <div class="gallery">
+                    <div class="gallery-item">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1eaad721-3375-4d97-a5fa-cbf8a87d60b8.png" alt="Pink roses">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/73632299-5dde-4ded-805a-88a7dcb4b5e4.png" alt="Pink tulips">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e9890063-b481-46f6-97a1-9fc753211e19.png" alt="Pink peonies">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d0daff3c-1751-492b-9b74-de28ac48d384.png" alt="Pink carnations">
+                    </div>
+                </div>
+                <p class="gallery-caption">Every flower blooms for you 🌸</p>
+            </div>
+
+        </div><!-- /.content-area -->
+    </div><!-- /.container -->
+
+    <script src="yo.js"></script>
+</body>
+</html>
